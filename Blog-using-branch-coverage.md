@@ -1,5 +1,5 @@
-### Coverage commands for running unites
-  My experience with branch coverage with unittests is quite unpleasant.  "coverage combine" is does not work without a workaround.  The code requires few iterations to combine.  Hence the below sequence.
+### Coverage commands for running unit testing
+  My experience with branch coverage with unit tests is quite unpleasant.  "coverage combine" is does not work without a workaround.  The code requires few iterations to combine.  Hence the below sequence.
 
 ``` bash
 $ coverage run -p --branch test/rewardtest.py
