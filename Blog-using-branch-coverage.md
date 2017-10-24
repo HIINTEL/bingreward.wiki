@@ -45,4 +45,4 @@ test/rewardtest.py              35      0      0      0   100%
 --------------------------------------------------------------
 TOTAL                         1755    219    441     77    85%
 
-As a result, this leaves a report.  Currently coveralls.io website does not collect these data but having this data available seems helpful for developer to detect failures.
+As a result, this leaves a report.  Currently coveralls.io website does not collect these data but having this data available seems helpful for developer to detect failures.  Also, importantly, branch coverage can not be combined with line coverages without "--branch" so subsequent "coverage erase" is required.
