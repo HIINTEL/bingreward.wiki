@@ -1,5 +1,5 @@
 ### Coverage commands for running unit testing
-  My experience with branch coverage with unit tests is quite unpleasant.  "coverage combine" is does not work without a workaround.  The code requires few iterations to combine.  Hence the below sequence.
+  My experience with branch coverage with unit tests is quite unpleasant.  "coverage combine" does not work without a workaround.  The code requires few iterations to combine.  Hence the below sequence.
 
 ``` bash
 $ coverage run -p --branch test/rewardtest.py
@@ -45,4 +45,4 @@ test/rewardtest.py              35      0      0      0   100%
 --------------------------------------------------------------
 TOTAL                         1755    219    441     77    85%
 
-As a result, this leaves a report.  Currently coveralls.io website does not collect these data but having this data available seems helpful for developer to detect failures.  Also, importantly, branch coverage can not be combined with line coverages without "--branch" so subsequent "coverage erase" is required.
+As a result, this results in a report.  Currently coveralls.io website does not collect these data but having this data available seems helpful for developer to detect failures.  Also, more importantly, branch coverage can not be combined with line coverages without "--branch" so subsequent "coverage erase" is required.
