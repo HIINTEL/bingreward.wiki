@@ -1,6 +1,9 @@
-# Plenty of issues with github instructions:
+# Plenty of issues with github PR merge instructions:
 
 [Original instructions](https://cl.ly/192c40051K29)
+
+- fails to note merge and resolve step
+- wrong in step 1 without origin
 
 
 ## Step 1: From your project repository, bring in the changes and test.
