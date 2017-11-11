@@ -10,6 +10,23 @@ language": objective-c
 script": make test
 ```
 
+### Running for iOS (https://github.com/dulaccc/DPMeterView/blob/master/.travis.yml)
+``` bash
+language: objective-c
+osx_image: xcode7.1
+sudo: false
+
+before_install:
+    - gem install cocoapods --no-rdoc --no-ri --no-document --quiet
+    - brew update
+    - brew upgrade xctool
+    - cd Example && pod update && cd $TRAVIS_BUILD_DIR
+
+script:
+    # Travis comes with xctool preinstalled
+    - xctool test -workspace Example/Example.xcworkspace -scheme DPMeterViewTests -sdk iphonesimulator
+```
+
 ### Running .travis.yml on Linux trusty
 
 ``` bash
