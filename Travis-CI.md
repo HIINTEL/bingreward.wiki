@@ -1,0 +1,35 @@
+
+# Purpose:
+
+I notice that Travis CI gives me access to OS, Linux Trusty, iOS, other build environment. Thus, it is worth the effort to try it out. I read this blog (https://blog.travis-ci.com/introducing-mac-ios-rubymotion-testing/).  And, it helped me improve my code by using code climate.  Code Climate looks for code duplication.
+
+
+### Running .travis.yml on Mac OS X (github's jpsim/LetterpressPlayer)
+``` bash
+language": objective-c
+script": make test
+```
+
+### Running .travis.yml on Linux trusty
+
+``` bash
+language: python
+dist: trusty
+sudo: false
+cache: pip
+python: 2.7
+
+env:
+  - TOXENV=py27
+  - TOXENV=py34
+  - TOXENV=py36
+
+before_script:
+  - pip install -r test/requirements.txt
+  - cp config.xml.dist config.xml
+
+script: nosetests -v  --processes=4 --process-timeout=200 --with-coverage --cover-package pkg --cover-package pkg/queryGenerators --cover-package test --cover-package . --cover-package pkg/queryGenerators test/*.py
+
+after_success:
+  - coverage report --omit '/home/travis/virtualenv/python2.7.13/*,mpmain.py'
+```
