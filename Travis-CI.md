@@ -9,7 +9,7 @@ By the way, I have added CircleCI's way but it does not support a free implement
 
 ### Running .travis.yml on Mac OS X (github's jpsim/LetterpressPlayer)
 ``` bash
-language": objective-c
+language: objective-c
 script": make test
 ```
 
