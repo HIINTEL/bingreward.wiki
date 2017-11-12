@@ -5,6 +5,8 @@ I notice that Travis CI gives me access to OS, Linux Trusty, iOS, other build en
 http://lint.travis-ci.org is the web lint website to verify the yaml.
 
 
+By the way, I have added CircleCI's way but it does not support a free implementation for MacOS
+
 ### Running .travis.yml on Mac OS X (github's jpsim/LetterpressPlayer)
 ``` bash
 language": objective-c
@@ -51,3 +53,6 @@ script: nosetests -v  --processes=4 --process-timeout=200 --with-coverage --cove
 after_success:
   - coverage report --omit '/home/travis/virtualenv/python2.7.13/*,mpmain.py'
 ```
+
+### references for CircleCI implementation
+https://www.viget.com/articles/using-junit-on-circleci-2-0-with-jest-and-eslint
