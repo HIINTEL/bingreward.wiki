@@ -2,6 +2,7 @@
 # Purpose:
 
 I notice that Travis CI gives me access to OS, Linux Trusty, iOS, other build environment. Thus, it is worth the effort to try it out. I read this blog (https://blog.travis-ci.com/introducing-mac-ios-rubymotion-testing/).  And, it helped me improve my code by using code climate.  Code Climate looks for code duplication.
+http://lint.travis-ci.org is the web lint website to verify the yaml.
 
 
 ### Running .travis.yml on Mac OS X (github's jpsim/LetterpressPlayer)
